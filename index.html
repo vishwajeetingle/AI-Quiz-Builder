@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AI Quiz Builder</title>
+</head>
+
+<body>
+
+<h2>AI Powered Knowledge Quiz</h2>
+<select id="difficulty">
+<option value="easy">Easy</option>
+<option value="medium">Medium</option>
+<option value="hard">Hard</option>
+</select>
+
+<input type="text" id="topic" placeholder="Enter Topic">
+<button onclick="generateQuiz()">Generate Quiz</button>
+
+<form id="quizForm">
+    <p id="loading" style="display:none;">Generating quiz... Please wait</p>
+<div id="quiz"></div>
+
+<br>
+<button type="button" onclick="submitQuiz()">Submit Quiz</button>
+</form>
+<button onclick="showHistory()">View Past Quizzes</button>
+<div id="history"></div>
+
+<h3 id="result"></h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
